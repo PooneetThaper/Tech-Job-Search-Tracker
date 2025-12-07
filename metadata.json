@@ -1,0 +1,5 @@
+{
+  "name": "CareerFlow AI",
+  "description": "A comprehensive job search tracker with Kanban board application management, daily habit tracking (LeetCode, System Design), and Gemini-powered interview preparation.",
+  "requestFramePermissions": []
+}
